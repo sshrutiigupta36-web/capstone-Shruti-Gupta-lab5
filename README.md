@@ -16,6 +16,12 @@ E-commerce Store UI (Minimalist Everyday Jewellery Store)
   - Tablet: `<= 768px` (1-column stacked layout)
   - Mobile: `<= 480px` (Stacked navigation links and smaller heading sizes)
 
+- **Breakpoints:**
+  - **Desktop (`> 768px` / `≥ 1024px`):** 3-column grid layout
+  - **Tablet (`<= 768px`):** 1-column stacked layout and stacked header items
+  - **Mobile (`<= 480px`):** Stacked navigation links and smaller heading sizes
+
 ## How to Run
-1. Download or clone the repository.
-2. Open `index.html` in any web browser.
+1. Download or clone the repository:
+   ```bash
+   git clone [https://github.com/sshrutiigupta36-web/capstone-Shruti-Gupta-lab5.git](https://github.com/sshrutiigupta36-web/capstone-Shruti-Gupta-lab5.git)
